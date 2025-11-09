@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rodney Sport - Camisetas Deportivas</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f5f5f5;
+      color: #0b1e3d;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #0b1e3d;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header img {
+      width: 100px;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      color: #d62828;
+      margin: 0.5rem 0;
+    }
+
+    .contenedor {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .descripcion {
+      margin-bottom: 2rem;
+      font-size: 1.1rem;
+      line-height: 1.5;
+    }
+
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      transition: transform 0.2s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    .card img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      color: #d62828;
+      margin: 0.8rem 0 0.4rem 0;
+    }
+
+    .card a {
+      display: inline-block;
+      text-decoration: none;
+      background-color: #0b1e3d;
+      color: white;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      margin-bottom: 1rem;
+      transition: background 0.3s ease;
+    }
+
+    .card a:hover {
+      background-color: #d62828;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #0b1e3d;
+      color: white;
+      padding: 1rem;
+      margin-top: 3rem;
+    }
+
+    footer a {
+      color: #d62828;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="img/logo.png" alt="Rodney Sport Logo" />
+    <h1>Rodney Sport</h1>
+    <p>Camisetas deportivas diseñadas para el rendimiento y la pasión.</p>
+  </header>
+
+  <div class="contenedor">
+    <div class="descripcion">
+      <p>
+        En <strong>Rodney Sport</strong> combinamos tecnología textil, estilo y comodidad
+        para que entrenes al máximo. Cada prenda tiene su propio código QR con información exclusiva.
+      </p>
+    </div>
+
+    <div class="productos">
+      <div class="card">
+        <img src="img/titan.jpg" alt="Camiseta Titan">
+        <h3>Camiseta Titan</h3>
+        <a href="productos/titan.html">Ver Detalles</a>
+      </div>
+
+      <div class="card">
+        <img src="img/furia-roja.jpg" alt="Camiseta Furia Roja">
+        <h3>Camiseta Furia Roja</h3>
+        <a href="productos/furia-roja.html">Ver Detalles</a>
+      </div>
+
+      <div class="card">
+        <img src="img/energy-blue.jpg" alt="Camiseta Energy Blue">
+        <h3>Camiseta Energy Blue</h3>
+        <a href="productos/energy-blue.html">Ver Detalles</a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p><b>Rodney Sport</b> - La marca de campeones</p>
+    <p>📍 Av. Principal 123, Quito, Ecuador</p>
+    <p>📞 +593 99 207 7061 | <a href="https://www.instagram.com/">@rodneysport</a></p>
+  </footer>
+
+</body>
+</html>
